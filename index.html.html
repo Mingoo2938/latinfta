@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>라틴관세사무소 - 수출입 통관, 식물·식품 검역, 무역 컨설팅</title>
+  <meta name="description" content="수출입 통관, 식물·식품 검역, EMS 통관, FTA·관세환급, 세관 대응을 대행하는 라틴관세사무소입니다.">
+  <meta name="keywords" content="관세사, 수출입통관, 식물검역, 식품검역, EMS통관, 관세환급, FTA컨설팅, 관세조사, 무역컨설팅, 라틴관세사무소">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="라틴관세사무소 - 수출입 통관, 식물·식품 검역, 무역 컨설팅">
+  <meta property="og:description" content="신속하고 정확한 통관과 검역, 기업 맞춤형 관세 컨설팅을 제공합니다.">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b2447;
+      --navy-2: #13376b;
+      --accent: #0e9f8e;
+      --accent-dark: #0a7c6f;
+      --ink: #1b2430;
+      --muted: #5b6676;
+      --line: #e3e8ef;
+      --bg-soft: #f5f7fa;
+      --white: #ffffff;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(11, 36, 71, .08);
+      --header-h: 72px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.7;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    h1, h2, h3, h4, p { margin: 0; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 88px 0; }
+    .section.soft { background: var(--bg-soft); }
+    .eyebrow {
+      display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .14em;
+      color: var(--accent); text-transform: uppercase; margin-bottom: 10px;
+    }
+    .section-head { max-width: 680px; margin-bottom: 44px; }
+    .section-head h2 { font-size: 34px; font-weight: 900; line-height: 1.3; color: var(--navy); }
+    .section-head p { margin-top: 12px; color: var(--muted); font-size: 16px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-weight: 700; font-size: 15px;
+      border: 2px solid transparent; cursor: pointer; transition: .2s ease; font-family: inherit;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-kakao { background: #FEE500; color: #3c1e1e; }
+    .btn-kakao:hover { filter: brightness(.95); }
+    .btn-naver { background: #03C75A; color: #fff; }
+    .btn-naver:hover { filter: brightness(.93); }
+    .btn-ghost { border-color: rgba(255, 255, 255, .6); color: #fff; }
+    .btn-ghost:hover { background: rgba(255, 255, 255, .12); }
+    .btn-outline { border-color: var(--navy); color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+
+    /* Header */
+    .header {
+      position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 1000;
+      display: flex; align-items: center; transition: background .25s, box-shadow .25s;
+    }
+    .header .container { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 22px; font-weight: 900; color: #fff; letter-spacing: -.02em; }
+    .logo span { color: #6fe3d3; }
+    .nav { display: flex; align-items: center; gap: 4px; }
+    .nav a.link {
+      padding: 10px 13px; font-size: 15px; font-weight: 500; color: rgba(255, 255, 255, .92);
+      border-radius: 8px; white-space: nowrap; transition: .15s;
+    }
+    .nav a.link:hover { color: #fff; background: rgba(255, 255, 255, .12); }
+    .nav .btn { padding: 9px 20px; font-size: 14px; margin-left: 10px; }
+    .menu-toggle { display: none; background: none; border: 0; color: #fff; font-size: 30px; cursor: pointer; }
+    .header.scrolled { background: rgba(255, 255, 255, .97); box-shadow: 0 2px 14px rgba(0, 0, 0, .08); backdrop-filter: blur(6px); }
+    .header.scrolled .logo { color: var(--navy); }
+    .header.scrolled .logo span { color: var(--accent); }
+    .header.scrolled .nav a.link { color: var(--ink); }
+    .header.scrolled .nav a.link:hover { background: var(--bg-soft); color: var(--navy); }
+    .header.scrolled .menu-toggle { color: var(--navy); }
+
+    /* Hero */
+    .hero {
+      position: relative; color: #fff; padding: calc(var(--header-h) + 90px) 0 0;
+      background:
+        linear-gradient(115deg, rgba(8, 28, 58, .93) 0%, rgba(11, 36, 71, .78) 55%, rgba(14, 159, 142, .35) 100%),
+        url('assets/img/hero-bg.jpg') center / cover no-repeat,
+        var(--navy);
+    }
+    .hero-inner { max-width: 760px; padding-bottom: 90px; }
+    .hero .eyebrow { color: #6fe3d3; }
+    .hero h1 { font-size: 48px; font-weight: 900; line-height: 1.25; letter-spacing: -.02em; }
+    .hero p.lead { margin-top: 20px; font-size: 18px; color: rgba(255, 255, 255, .85); max-width: 620px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+
+    .quick {
+      position: relative; z-index: 2; margin-top: -1px;
+      background: rgba(255, 255, 255, .08); border-top: 1px solid rgba(255, 255, 255, .18);
+      backdrop-filter: blur(6px);
+    }
+    .quick-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .quick-item {
+      display: flex; align-items: center; gap: 14px; padding: 22px 18px;
+      border-right: 1px solid rgba(255, 255, 255, .14); transition: background .2s;
+    }
+    .quick-item:last-child { border-right: 0; }
+    .quick-item:hover { background: rgba(255, 255, 255, .1); }
+    .quick-item i { font-size: 28px; color: #6fe3d3; }
+    .quick-item strong { display: block; font-size: 16px; font-weight: 700; }
+    .quick-item small { color: rgba(255, 255, 255, .7); font-size: 13px; }
+
+    /* Why */
+    .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .why-card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 30px 26px; transition: .25s;
+    }
+    .why-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
+    .why-card .no { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .1em; }
+    .why-card h3 { margin: 10px 0 10px; font-size: 19px; font-weight: 700; color: var(--navy); }
+    .why-card p { font-size: 14.5px; color: var(--muted); }
+
+    /* Process */
+    .process { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: step; }
+    .step {
+      position: relative; background: #fff; border-radius: var(--radius); padding: 28px 22px 26px;
+      box-shadow: var(--shadow);
+    }
+    .step::before {
+      counter-increment: step; content: "0" counter(step);
+      display: block; font-size: 30px; font-weight: 900; color: var(--accent); margin-bottom: 10px;
+    }
+    .step h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .step p { font-size: 14px; color: var(--muted); }
+
+    /* Services */
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .service {
+      display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 28px 24px; transition: .25s;
+    }
+    .service:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent); }
+    .service .ic {
+      width: 52px; height: 52px; display: grid; place-items: center; border-radius: 14px;
+      background: rgba(14, 159, 142, .12); color: var(--accent-dark); font-size: 26px; margin-bottom: 18px;
+    }
+    .service h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .service p { font-size: 14px; color: var(--muted); }
+
+    /* Customers */
+    .cust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .cust {
+      background: var(--navy); color: #fff; border-radius: var(--radius); padding: 34px 30px;
+      background-image: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+    }
+    .cust i { font-size: 30px; color: #6fe3d3; }
+    .cust h3 { margin: 14px 0 10px; font-size: 20px; font-weight: 700; }
+    .cust p { font-size: 14.5px; color: rgba(255, 255, 255, .8); }
+    .cust a {
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; font-size: 14px; font-weight: 700; color: #6fe3d3;
+    }
+
+    /* Cases */
+    .case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .case {
+      display: flex; flex-direction: column; justify-content: space-between; background: #fff;
+      border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); min-height: 260px;
+    }
+    .case i.big { font-size: 34px; color: #03C75A; }
+    .case h3 { margin: 14px 0 10px; font-size: 19px; font-weight: 700; color: var(--navy); }
+    .case p { font-size: 14.5px; color: var(--muted); }
+    .case .more { margin-top: 20px; font-weight: 700; font-size: 14px; color: var(--accent-dark); display: inline-flex; align-items: center; gap: 6px; }
+    .center-cta { text-align: center; margin-top: 34px; }
+
+    /* Team */
+    .profile {
+      display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center;
+      background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 40px; max-width: 900px;
+    }
+    .profile .photo {
+      width: 200px; height: 200px; border-radius: 50%; object-fit: cover; background: var(--bg-soft);
+      border: 6px solid var(--bg-soft);
+    }
+    .profile .role { color: var(--accent-dark); font-weight: 700; margin: 4px 0 16px; }
+    .profile h3 { font-size: 28px; font-weight: 900; color: var(--navy); }
+    .profile p { color: var(--muted); font-size: 15.5px; }
+    .profile .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .profile .actions .btn { padding: 10px 20px; font-size: 14px; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 36px; align-items: start; }
+    .info-item { display: flex; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .info-item i { font-size: 24px; color: var(--accent); margin-top: 2px; }
+    .info-item h3 { font-size: 15px; font-weight: 700; color: var(--navy); }
+    .info-item p { font-size: 15px; color: var(--muted); }
+    .map { margin-top: 22px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+    .map iframe { display: block; width: 100%; height: 270px; border: 0; }
+
+    form.inquiry {
+      background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 34px; box-shadow: var(--shadow);
+    }
+    .field { margin-bottom: 18px; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    label { display: block; font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    input[type=text], input[type=email], textarea {
+      width: 100%; padding: 12px 14px; border: 1px solid #cfd6e0; border-radius: 10px;
+      font: inherit; font-size: 15px; color: var(--ink); background: #fff; transition: .15s;
+    }
+    input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(14, 159, 142, .15); }
+    textarea { resize: vertical; min-height: 170px; }
+    .agree { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+    .agree input { margin-top: 5px; }
+    .form-msg { display: none; margin-top: 16px; padding: 12px 14px; border-radius: 10px; font-size: 14.5px; }
+    .form-msg.ok { display: block; background: #e7f7f3; color: #0a6c5f; }
+    .form-msg.err { display: block; background: #fdecec; color: #a12a2a; }
+    form.inquiry .btn { width: 100%; }
+    form.inquiry .btn[disabled] { opacity: .6; cursor: wait; }
+
+    /* Footer */
+    .footer { background: #081a35; color: rgba(255, 255, 255, .75); padding: 56px 0 28px; font-size: 14.5px; }
+    .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 36px; }
+    .footer .logo { display: inline-block; margin-bottom: 14px; }
+    .footer h4 { color: #fff; font-size: 15px; margin-bottom: 14px; }
+    .footer li { margin-bottom: 8px; }
+    .footer a:hover { color: #6fe3d3; }
+    .footer-bottom { margin-top: 36px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 13px; text-align: center; }
+
+    /* Floating buttons */
+    .float-kakao {
+      position: fixed; right: 24px; bottom: 24px; z-index: 999; width: 60px; height: 60px; border-radius: 50%;
+      background: #FEE500; color: #3c1e1e; display: grid; place-items: center; font-size: 26px;
+      box-shadow: 0 6px 22px rgba(0, 0, 0, .25); transition: transform .2s;
+    }
+    .float-kakao:hover { transform: scale(1.08); }
+    .to-top {
+      position: fixed; right: 30px; bottom: 98px; z-index: 999; width: 46px; height: 46px; border-radius: 50%;
+      background: var(--navy); color: #fff; display: grid; place-items: center; font-size: 22px;
+      opacity: 0; pointer-events: none; transition: .25s; border: 0; cursor: pointer;
+    }
+    .to-top.show { opacity: .9; pointer-events: auto; }
+
+    /* Reveal animation */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .process { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 960px) {
+      .menu-toggle { display: block; }
+      .nav {
+        position: absolute; top: var(--header-h); left: 0; right: 0; flex-direction: column; align-items: stretch;
+        background: #fff; padding: 12px 20px 20px; box-shadow: 0 10px 20px rgba(0, 0, 0, .1); display: none;
+      }
+      .nav.open { display: flex; }
+      .nav a.link { color: var(--ink) !important; padding: 13px 8px; border-bottom: 1px solid var(--line); border-radius: 0; }
+      .nav .btn { margin: 14px 0 0; }
+      .header.menu-open { background: #fff; }
+      .header.menu-open .logo { color: var(--navy); }
+      .header.menu-open .logo span { color: var(--accent); }
+      .header.menu-open .menu-toggle { color: var(--navy); }
+      .contact-grid { grid-template-columns: 1fr; }
+      .cust-grid, .case-grid { grid-template-columns: 1fr; }
+      .quick-grid { grid-template-columns: repeat(2, 1fr); }
+      .quick-item:nth-child(2) { border-right: 0; }
+      .quick-item:nth-child(-n+2) { border-bottom: 1px solid rgba(255, 255, 255, .14); }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .section { padding: 64px 0; }
+      .hero h1 { font-size: 32px; }
+      .hero p.lead { font-size: 16px; }
+      .hero-inner { padding-bottom: 60px; }
+      .section-head h2 { font-size: 27px; }
+      .services-grid, .why-grid, .process { grid-template-columns: 1fr; }
+      .profile { grid-template-columns: 1fr; text-align: center; padding: 30px 22px; }
+      .profile .photo { margin: 0 auto; }
+      .profile .actions { justify-content: center; }
+      .row2 { grid-template-columns: 1fr; }
+      form.inquiry { padding: 24px 20px; }
+      .quick-item { padding: 16px 12px; gap: 10px; }
+      .quick-item i { font-size: 22px; }
+      .quick-item strong { font-size: 14px; }
+      .quick-item small { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#top" class="logo">라틴<span>관세사무소</span></a>
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <a class="link" href="#about">회사소개</a>
+        <a class="link" href="#services">업무분야</a>
+        <a class="link" href="#process">진행절차</a>
+        <a class="link" href="#customers">고객별 안내</a>
+        <a class="link" href="#cases">업무사례</a>
+        <a class="link" href="#team">관세사 소개</a>
+        <a class="btn btn-primary" href="#contact">상담 문의</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false"><i class="bi bi-list"></i></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <span class="eyebrow">Latin Customs Broker</span>
+          <h1>신속하고 정확한 통관,<br>라틴관세사무소가 함께합니다</h1>
+          <p class="lead">수출입 통관, 식물·식품 검역, EMS 통관, FTA·관세환급, 세관 대응까지. 품목과 거래 구조에 맞는 방법을 먼저 검토하고 진행합니다.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary"><i class="bi bi-envelope"></i> 상담 문의하기</a>
+            <a href="https://pf.kakao.com/_qZznG/chat" target="_blank" rel="noopener" class="btn btn-kakao"><i class="bi bi-chat-fill"></i> 카카오톡 상담</a>
+            <a href="#services" class="btn btn-ghost">업무분야 보기</a>
+          </div>
+        </div>
+      </div>
+      <div class="quick">
+        <div class="container">
+          <div class="quick-grid">
+            <a class="quick-item" href="https://unipass.customs.go.kr" target="_blank" rel="noopener">
+              <i class="bi bi-search"></i>
+              <span><strong>수입화물 통관조회</strong><small>관세청 UNI-PASS</small></span>
+            </a>
+            <a class="quick-item" href="https://service.epost.go.kr" target="_blank" rel="noopener">
+              <i class="bi bi-envelope-paper"></i>
+              <span><strong>EMS·우편물 조회</strong><small>우체국 국제우편</small></span>
+            </a>
+            <a class="quick-item" href="#contact">
+              <i class="bi bi-upc-scan"></i>
+              <span><strong>HS코드·세율 문의</strong><small>품목 알려주시면 회신</small></span>
+            </a>
+            <a class="quick-item" href="tel:07086566465">
+              <i class="bi bi-telephone"></i>
+              <span><strong>전화 상담</strong><small>070-8656-6465</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Customs Broker</span>
+          <h2>관세사가 필요한 이유</h2>
+          <p>복잡한 통관 절차부터 무역 리스크 관리까지, 라틴관세사무소는 고객의 비용 절감과 적법한 물류 흐름을 최우선으로 생각합니다.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span class="no">01</span>
+            <h3>무역 리스크 관리</h3>
+            <p>계약, 결제, 운송 조건에 따라 달라지는 세액과 통관 요건을 신고 전에 확인합니다.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="no">02</span>
+            <h3>통관 요건 사전 점검</h3>
+            <p>수출입 서류, 인증, 검역 같은 요건을 미리 확인해 반출 지연을 줄입니다.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="no">03</span>
+            <h3>관세 환급·감면</h3>
+            <p>FTA 협정세율과 관세환급을 적용할 수 있는지 거래 구조별로 검토합니다.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="no">04</span>
+            <h3>세관 업무 지원</h3>
+            <p>세관 신고부터 심사·조사 대응에 필요한 자료 준비와 소명까지 함께합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section soft" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Expertise</span>
+          <h2>업무분야</h2>
+          <p>고객의 비즈니스 환경에 맞춰 전문적인 관세·무역 서비스를 제공합니다.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-box-arrow-in-down"></i></div>
+            <h3>수입통관</h3>
+            <p>일반 화물과 특송 화물의 수입신고, 세율 검토, 수입 요건 확인과 면허 발급까지 대행합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-box-arrow-up"></i></div>
+            <h3>수출통관</h3>
+            <p>수출신고, 적재 확인, 정정과 취하 등 선적 전후의 통관 업무를 대행합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-flower2"></i></div>
+            <h3>동식물·식품 검역 대행</h3>
+            <p>식물방역법, 식품위생법 등 부처별 수입 요건 확인과 검역 신청, 세관 통관을 함께 처리합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-send"></i></div>
+            <h3>EMS·특송통관</h3>
+            <p>EMS나 특송으로 반입된 물품의 개인·사업자 수입신고를 대행합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-patch-check"></i></div>
+            <h3>FTA 원산지 관리</h3>
+            <p>원산지 결정기준 판정, 원산지증명서 발급 대행, 인증수출자 취득을 지원합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-cash-coin"></i></div>
+            <h3>관세환급 컨설팅</h3>
+            <p>소요량 산정과 환급 요건 분석으로 적법한 범위에서 환급금을 챙기도록 돕습니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-shield-check"></i></div>
+            <h3>관세심사·조사 대응</h3>
+            <p>기업심사, 기획심사, 외환조사에 대비한 사전 진단과 조사 시 대리 대응을 수행합니다.</p>
+          </div>
+          <div class="service reveal">
+            <div class="ic"><i class="bi bi-upc-scan"></i></div>
+            <h3>품목분류(HS Code) 자문</h3>
+            <p>신제품의 정확한 관세율 적용을 위해 체계적인 HS Code 분류 자문을 제공합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Process</span>
+          <h2>의뢰부터 완료까지</h2>
+          <p>메일, 전화, 카카오톡 어느 쪽으로든 시작하실 수 있습니다.</p>
+        </div>
+        <div class="process">
+          <div class="step reveal">
+            <h3>상담</h3>
+            <p>품목, 거래 국가, 거래 방식을 전화·메일·카카오톡으로 알려 주세요.</p>
+          </div>
+          <div class="step reveal">
+            <h3>서류 전달</h3>
+            <p>인보이스, 패킹리스트, B/L 등 업무에 필요한 서류를 보내 주세요.</p>
+          </div>
+          <div class="step reveal">
+            <h3>검토 및 안내</h3>
+            <p>품목분류, 세율, 요건을 확인해 예상 세액과 준비 서류를 안내합니다.</p>
+          </div>
+          <div class="step reveal">
+            <h3>신고 및 신청</h3>
+            <p>확인해 주시면 세관 신고 또는 관련 기관 신청을 진행합니다.</p>
+          </div>
+          <div class="step reveal">
+            <h3>결과 및 청구</h3>
+            <p>신고필증 등 결과 서류와 세금, 수수료 청구서를 전달합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customers -->
+    <section class="section soft" id="customers">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">For Customers</span>
+          <h2>고객별 안내</h2>
+          <p>어떤 거래를 하시는지에 따라 먼저 확인할 사항이 다릅니다.</p>
+        </div>
+        <div class="cust-grid">
+          <div class="cust reveal">
+            <i class="bi bi-building"></i>
+            <h3>수출입 기업</h3>
+            <p>선적 전에 요건, 세율, 원산지 기준을 검토하고 FTA 원산지증명과 관세환급까지 연결합니다.</p>
+            <a href="#contact">상담 문의 <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="cust reveal">
+            <i class="bi bi-shop"></i>
+            <h3>소상공인·온라인 셀러</h3>
+            <p>주문 전에 인증, 식품·식물 요건, 원산지 표시 등을 확인해 통관 단계의 지연을 줄입니다.</p>
+            <a href="#contact">상담 문의 <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="cust reveal">
+            <i class="bi bi-flower3"></i>
+            <h3>식물·식품 수입업체</h3>
+            <p>검역 대상 여부와 필요 서류를 먼저 확인하고, 검역 신청과 세관 통관을 한 번에 진행합니다.</p>
+            <a href="#contact">상담 문의 <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cases</span>
+          <h2>업무사례</h2>
+          <p>실제 통관 및 컨설팅 처리 사례를 공식 블로그에서 확인하세요.</p>
+        </div>
+        <div class="case-grid">
+          <div class="case reveal">
+            <div>
+              <i class="bi bi-box-seam big"></i>
+              <h3>수출입 통관 &amp; 품목분류</h3>
+              <p>일반·특송 화물의 신고 처리 과정과 신제품 HS Code 판정 노하우를 공유합니다.</p>
+            </div>
+            <a class="more" href="https://blog.naver.com/latinfta" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 자세히 보기</a>
+          </div>
+          <div class="case reveal">
+            <div>
+              <i class="bi bi-file-earmark-check big"></i>
+              <h3>FTA 원산지증명 &amp; 환급</h3>
+              <p>인증수출자 취득 절차와 소요량 산정을 통한 관세 환급 사례입니다.</p>
+            </div>
+            <a class="more" href="https://blog.naver.com/latinfta" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 자세히 보기</a>
+          </div>
+          <div class="case reveal">
+            <div>
+              <i class="bi bi-shield-check big"></i>
+              <h3>식물·식품 검역 대행</h3>
+              <p>식물·식품 등 부처별 요건 검역 통과 사례와 세관 기업심사 사전 진단 후기입니다.</p>
+            </div>
+            <a class="more" href="https://blog.naver.com/latinfta" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 자세히 보기</a>
+          </div>
+        </div>
+        <div class="center-cta reveal">
+          <a class="btn btn-naver" href="https://blog.naver.com/latinfta" target="_blank" rel="noopener"><i class="bi bi-journal-text"></i> 공식 블로그 방문하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section soft" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">People</span>
+          <h2>관세사 소개</h2>
+          <p>풍부한 현장 실무 경험을 바탕으로 기업의 성공적인 글로벌 비즈니스를 지원합니다.</p>
+        </div>
+        <div class="profile reveal">
+          <img class="photo" src="assets/img/team/profile.png" alt="천민구 대표 관세사"
+               onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 200%27%3E%3Crect width=%27200%27 height=%27200%27 fill=%27%23e9eef5%27/%3E%3Ccircle cx=%27100%27 cy=%2780%27 r=%2742%27 fill=%27%23b9c4d3%27/%3E%3Cellipse cx=%27100%27 cy=%27186%27 rx=%2770%27 ry=%2762%27 fill=%27%23b9c4d3%27/%3E%3C/svg%3E';">
+          <div>
+            <h3>천민구</h3>
+            <p class="role">대표 관세사</p>
+            <p>무역회사와 포워더(Forwarder) 현장에서 쌓은 다양한 실무 경력을 바탕으로, 단순한 통관 대리인을 넘어 귀사의 성공적인 글로벌 비즈니스를 함께 고민하고 해결하는 <strong>든든한 비즈니스 파트너</strong>가 되어 드리겠습니다.</p>
+            <div class="actions">
+              <a class="btn btn-outline" href="mailto:latinfta@latinfta.co.kr"><i class="bi bi-envelope"></i> 이메일 문의</a>
+              <a class="btn btn-kakao" href="https://pf.kakao.com/_qZznG/chat" target="_blank" rel="noopener"><i class="bi bi-chat-fill"></i> 카카오톡 상담</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>오시는 길 및 문의</h2>
+          <p>통관 의뢰 및 관세 상담이 필요하시면 언제든 연락 주세요. 품목, 국가, 거래 방식을 함께 알려주시면 더 빠르게 안내드립니다.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="info-item">
+              <i class="bi bi-geo-alt"></i>
+              <div><h3>주소</h3><p>서울특별시 강서구 공항대로41길 66, 324호</p></div>
+            </div>
+            <div class="info-item">
+              <i class="bi bi-telephone"></i>
+              <div><h3>전화상담</h3><p><a href="tel:07086566465">070-8656-6465</a></p></div>
+            </div>
+            <div class="info-item">
+              <i class="bi bi-envelope"></i>
+              <div><h3>이메일 문의</h3><p><a href="mailto:latinfta@latinfta.co.kr">latinfta@latinfta.co.kr</a></p></div>
+            </div>
+            <div class="info-item" style="border-bottom:0;">
+              <i class="bi bi-chat-fill" style="color:#c9a900;"></i>
+              <div><h3>카카오톡 채널</h3><p><a href="https://pf.kakao.com/_qZznG/chat" target="_blank" rel="noopener">1:1 상담하기</a></p></div>
+            </div>
+            <div class="map">
+              <iframe src="https://maps.google.com/maps?q=서울특별시+강서구+공항대로41길+66&t=&z=17&ie=UTF8&iwloc=&output=embed" title="사무소 위치" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <form class="inquiry reveal" id="inquiryForm" action="forms/contact.php" method="post">
+            <div class="row2">
+              <div class="field">
+                <label for="name-field">담당자 성함 (또는 기업명)</label>
+                <input type="text" name="name" id="name-field" required>
+              </div>
+              <div class="field">
+                <label for="email-field">이메일 주소</label>
+                <input type="email" name="email" id="email-field" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject-field">문의 제목</label>
+              <input type="text" name="subject" id="subject-field" required>
+            </div>
+            <div class="field">
+              <label for="message-field">문의 내용 (통관 품목, 국가, 요청사항 등)</label>
+              <textarea name="message" id="message-field" required></textarea>
+            </div>
+            <label class="agree" for="agree-field">
+              <input type="checkbox" id="agree-field" required>
+              <span>문의 응대를 위해 성함, 이메일, 문의 내용을 수집·이용하는 데 동의합니다.</span>
+            </label>
+            <button type="submit" class="btn btn-primary" id="submitBtn">문의 보내기</button>
+            <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="logo">라틴<span>관세사무소</span></a>
+          <p>서울특별시 강서구 공항대로41길 66, 324호</p>
+          <p style="margin-top:10px;"><strong style="color:#fff;">대표전화</strong> 070-8656-6465</p>
+          <p><strong style="color:#fff;">이메일</strong> latinfta@latinfta.co.kr</p>
+        </div>
+        <div>
+          <h4>바로가기</h4>
+          <ul>
+            <li><a href="#about">회사소개</a></li>
+            <li><a href="#services">업무분야</a></li>
+            <li><a href="#process">진행절차</a></li>
+            <li><a href="#cases">업무사례</a></li>
+            <li><a href="#contact">문의</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>채널</h4>
+          <ul>
+            <li><a href="https://blog.naver.com/latinfta" target="_blank" rel="noopener">네이버 공식 블로그</a></li>
+            <li><a href="https://pf.kakao.com/_qZznG/chat" target="_blank" rel="noopener">카카오톡 채널 상담</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Copyright <strong style="color:#fff;">라틴관세사무소</strong> All Rights Reserved</div>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <button class="to-top" id="toTop" aria-label="맨 위로"><i class="bi bi-arrow-up-short"></i></button>
+  <a class="float-kakao" href="https://pf.kakao.com/_qZznG/chat" target="_blank" rel="noopener" title="카카오톡 1:1 상담" aria-label="카카오톡 1:1 상담"><i class="bi bi-chat-fill"></i></a>
+
+  <script>
+    (function () {
+      var header = document.getElementById('header');
+      var nav = document.getElementById('nav');
+      var toggle = document.getElementById('menuToggle');
+      var toTop = document.getElementById('toTop');
+
+      function onScroll() {
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        header.classList.toggle('scrolled', y > 40);
+        toTop.classList.toggle('show', y > 500);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        header.classList.toggle('menu-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.querySelector('i').className = open ? 'bi bi-x' : 'bi bi-list';
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A' && nav.classList.contains('open')) {
+          nav.classList.remove('open');
+          header.classList.remove('menu-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.querySelector('i').className = 'bi bi-list';
+        }
+      });
+      toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+      // Reveal on scroll
+      var items = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.12 });
+        items.forEach(function (el) { io.observe(el); });
+      } else {
+        items.forEach(function (el) { el.classList.add('in'); });
+      }
+
+      // Contact form (existing forms/contact.php, responds "OK" on success)
+      var form = document.getElementById('inquiryForm');
+      var msg = document.getElementById('formMsg');
+      var btn = document.getElementById('submitBtn');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        msg.className = 'form-msg';
+        msg.textContent = '';
+        btn.disabled = true;
+        var label = btn.textContent;
+        btn.textContent = '전송 중...';
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'X-Requested-With': 'XMLHttpRequest' } })
+          .then(function (res) {
+            if (!res.ok) { throw new Error('전송에 실패했습니다. (' + res.status + ')'); }
+            return res.text();
+          })
+          .then(function (text) {
+            if (text.trim() === 'OK') {
+              msg.className = 'form-msg ok';
+              msg.textContent = '문의가 성공적으로 접수되었습니다. 담당자가 확인 후 신속히 연락드리겠습니다.';
+              form.reset();
+            } else {
+              throw new Error(text || '전송에 실패했습니다.');
+            }
+          })
+          .catch(function () {
+            msg.className = 'form-msg err';
+            msg.textContent = '문의 전송에 실패했습니다. 전화(070-8656-6465) 또는 카카오톡으로 문의해 주세요.';
+          })
+          .finally(function () {
+            btn.disabled = false;
+            btn.textContent = label;
+          });
+      });
+    })();
+  </script>
+</body>
+
+</html>
